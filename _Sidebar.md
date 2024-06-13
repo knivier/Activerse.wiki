@@ -1,0 +1,2 @@
+### Please remember, the code is always updating!
+It will never be the upmost perfect code for a game engine and/or library, so always open up an issue via Github if you ever see one. The code is constantly updating, and backward compatibility may be impacted as a result.
