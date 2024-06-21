@@ -25,6 +25,7 @@ Inside the conditionals, we can add movement using the `move(int x)` or `turn(do
 Check out the code below to see how we're combining all of this.
 
 ```java
+import ActiverseEngine.*; //required to retrieve packages from main files
 public class Player extends Actor {
     public Player() {
         // Creates new Player Object
@@ -64,6 +65,7 @@ public class Player extends Actor {
 To create a new world, you're creating a subclass of World.
 We'll use MyWorld in this scenario. First, create the subclass. Next, create the constructor and make sure it matches (or match) to the Main.java code.
 ```java
+import ActiverseEngine.*;
 public static void main(String[] args) {
      Activerse.start(new %WORLDNAME%()); // Replace %WORLDNAME% with the world you're editing
 }
@@ -73,6 +75,7 @@ After that, you want to make sure you're having the correct size for your world.
 You can create a new Background image via `setBackgroundImage()`, and finally add your desired actor object using `addObject(actor, locationX, locationY);`.
 
 ```java
+import ActiverseEngine.*;
 public class MyWorld extends World {  // Making a subclass of World named MyWorld
     public MyWorld() {
         super(400, 400, 1); // Setting the size (window size) to a 400x400 size with pixel or cellSize of 1
