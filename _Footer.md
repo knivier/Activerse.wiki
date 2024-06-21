@@ -1,1 +1,1 @@
-Created by Knivier. The Wiki may not have the most relevant information, and may have delayed updates during game updates. The wiki was last updated for version v1.0.5-delta.
+Created by Knivier. The Wiki may not have the most relevant information, and may have delayed updates during game updates. The wiki was last updated for version v1.0.7-delta.
