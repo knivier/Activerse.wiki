@@ -19,3 +19,7 @@ I'd absolutely love contributions to my work, and there are many ways to do so i
 
 ### How can I get started?
 To get started, all you need to do is follow the Wiki tutorials! You've made it through Chapter 0 which is this home page! Go onto the next section and good luck coding! 
+
+### I want more resources!
+For more deeply informational resources, below is the Activerse Developers Insider Release 1, attributed with v1.0.8-delta. This guide is mainly AI paraphrased and generated, but fact checked and is the best guide for those that want to delve deeply into the mechanics of the game and how it works.
+[ActiverseInsiderv1.pdf](https://github.com/user-attachments/files/16058720/Activerse.Developers.Insider.Release_.1.pdf)
