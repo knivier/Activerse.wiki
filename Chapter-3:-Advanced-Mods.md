@@ -1,4 +1,4 @@
-### Advanced Mods to Game Play
+# Advanced Mods to Game Play
 **Warning**: These modifications should occur if you're experienced with Java and understand how the game and engine deeply works. If you wrongly configure any of these settings, it may result in errors.
 
 ## Activerse Properties File
