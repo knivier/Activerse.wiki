@@ -60,6 +60,6 @@ When you start, `logs.log` should look like this:
 
 As previously discussed, MPS is the memory changes per second. Alongside that, the FPS is logged. The format is as shown below:
 
-**Date (YYYY/MM/DD) | MPS (X) @ FPS (X)**
+**Date (YYYY/MM/DD) Time (24h):MM:SS | MPS (X) @ FPS (X)**
 
 This information is the same that would be shown in the debug menu, but it provides a timeline which may be helpful in certain scenarios.
