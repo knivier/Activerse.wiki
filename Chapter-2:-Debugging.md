@@ -8,8 +8,8 @@ The easiest way to debug in Activerse is by enabling the debug button in `active
 ![image](https://github.com/knivier/Activerse/assets/104603427/4e82f6b7-a39e-49bb-94b7-4a478370373d)
 
 When you click this button, the following information should show up:
-* Current FPS 
-* Memory Per Second (MPS or in v1.1, MUPS)
+* Current FPS w/target FPS
+* Memory Per Second (MPS or in v1.1.0, MUPS)
 * Any present actors w/collision state & location
 * Loaded images 
 * Current playing sounds
@@ -25,7 +25,7 @@ If you have many objects loaded into the screen, lots of audio playing, loops or
 
 ### Using MPS 
 
-Introduced in v1.1, MPS or Memory Per Second shows you the state of RAM being used every second in megabytes. If you wish, via the `activerse.properties` file, you may enable the logging RAM feature which will write the MPS with the time before it.
+Introduced in v1.1, MPS or Memory Per Second shows you the state of RAM being used every second in megabytes. If you wish, via the `activerse.properties` file, you may enable the logging feature which will write the MPS with the time before it.
 
 You may see negative numbers sometimes in MPS and this is due to the JVM automatic garbage collector, helping manage your memory.
 
@@ -42,3 +42,24 @@ This information is really only useful when you don't see your image or hear you
 ### Using current keys pressed
 
 This information is only useful if you're tinkering with the `KeyboardInfo.java` class inside the ActiverseEngine package (not recommended). If you're pressing a key and it's not being detected, something has gone wrong inside that class.
+
+## Logging
+### How can I enable logging?
+
+Your logging file should look like this by default.
+
+![image](https://github.com/knivier/Activerse/assets/104603427/6e170baa-59d1-4b95-8b61-9cd94d7c6bc6)
+
+To enable logging, just change the false value beside logging to true. 
+
+### What information is displayed?
+
+When you start, `logs.log` should look like this:
+
+![image](https://github.com/knivier/Activerse/assets/104603427/3e80e4b9-9304-4d07-a5db-96093e3deb58)
+
+As previously discussed, MPS is the memory changes per second. Alongside that, the FPS is logged. The format is as shown below:
+
+**Date (YYYY/MM/DD) | MPS (X) @ FPS (X)**
+
+This information is the same that would be shown in the debug menu, but it provides a timeline which may be helpful in certain scenarios.
