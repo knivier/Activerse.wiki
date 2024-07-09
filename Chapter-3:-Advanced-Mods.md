@@ -19,7 +19,7 @@ Modifying target game FPS will result in a more fluid game but will also decreas
 
 Modifying the debug button state simply modifies if it will show up or not. This may be desired if you want a cleaner look and/or don't require the debug button.
 
-Having logging enabled shows MPS with a time stamp.
+Having logging enabled shows MPS with a time stamp, alongside the FPS.
 
 ## `update()` method via World Subclasses
 
