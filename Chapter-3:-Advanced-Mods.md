@@ -7,6 +7,8 @@
 
 The `activerse.properties` file is a configuration file used by the Activerse game engine to customize various aspects of the game's behavior and settings. It typically resides in the project directory and contains key-value pairs that define parameters such as frame rates, debug options, memory logging, and other configurations. These settings typically configure deep into the code, which allows you to modify key aspects of the game without risk of bricking the engine.
 
+![properties file](https://github.com/knivier/Activerse/assets/104603427/094b0c5d-0cc7-4674-ab20-e9c85ce40dec)
+
 ### What can you exactly modify?
 
 Currently, the following options are available to modify (v1.1): 
@@ -26,6 +28,8 @@ Having logging enabled shows MPS with a time stamp, alongside the FPS.
 ### What is the `update()` method?
 
 The update() method  is a crucial part of the game loop responsible for updating the game's state. It typically includes readiness to implement logic to handle game physics, AI behaviors, player input, and other real-time updates required to progress the game's simulation. This method is called repeatedly, usually at fixed intervals (determined by the game's frame rate), to ensure smooth gameplay and accurate game logic execution.
+
+![update() method](https://github.com/knivier/Activerse/assets/104603427/65dc1d97-6adf-4ebe-ac6a-4339ea70cfe0)
 
 ### What can I do with it?
 
