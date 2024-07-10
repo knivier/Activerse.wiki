@@ -54,9 +54,9 @@ To enable logging, just change the false value beside logging to true.
 
 ### What information is displayed?
 
-When you start, `logs.log` should look like this:
+When you start, `logs.log` should look like this (v1.2.2 Logging Reform):
 
-![image](https://github.com/knivier/Activerse/assets/104603427/3e80e4b9-9304-4d07-a5db-96093e3deb58)
+![logs](https://github.com/knivier/Activerse/assets/104603427/ba2f375f-a772-48d1-85d7-2ddf4c634a57)
 
 As previously discussed, MPS is the memory changes per second. Alongside that, the FPS is logged. The format is as shown below:
 
