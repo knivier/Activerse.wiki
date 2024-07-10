@@ -56,10 +56,10 @@ To enable logging, just change the false value beside logging to true.
 
 When you start, `logs.log` should look like this (v1.2.2 Logging Reform):
 
-![logs](https://github.com/knivier/Activerse/assets/104603427/ba2f375f-a772-48d1-85d7-2ddf4c634a57)
+![new logs img](https://github.com/knivier/Activerse/assets/104603427/68439e04-0567-4a0c-ba63-3031f7b08e52)
 
 As previously discussed, MPS is the memory changes per second. Alongside that, the FPS is logged. The format is as shown below:
 
-**Date (YYYY/MM/DD) Time (24h):MM:SS | MPS (X) @ FPS (X)**
+**Session Time (X) | Date (YYYY-MM-DD) Time (XX24H:MM:SS) | MPS: X.XX MB/s @ FPS: X target@ X**
 
 This information is the same that would be shown in the debug menu, but it provides a timeline which may be helpful in certain scenarios.
