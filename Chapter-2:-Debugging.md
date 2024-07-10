@@ -48,7 +48,7 @@ This information is only useful if you're tinkering with the `KeyboardInfo.java`
 
 Your logging file should look like this by default.
 
-![image](https://github.com/knivier/Activerse/assets/104603427/6e170baa-59d1-4b95-8b61-9cd94d7c6bc6)
+![properties file](https://github.com/knivier/Activerse/assets/104603427/751773e1-4ad0-4b99-b2b5-666995f5faa1)
 
 To enable logging, just change the false value beside logging to true. 
 
