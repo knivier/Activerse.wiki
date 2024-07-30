@@ -1,1 +1,1 @@
-Created by Knivier. The Wiki may not have the most relevant information, and may have delayed updates during game updates. The wiki was last updated for version v1.1.2-fix
+This project is created and maintained by Knivier, which includes all projects, bugs, and this Wiki. Due to delayed updates for the Wiki, it may not have the most relevant information. The Wiki was last updated for v1.2.0 @ 7/30/2024
