@@ -1,1 +1,1 @@
-This project is created and maintained by Knivier, which includes all projects, bugs, and this Wiki. Due to delayed updates for the Wiki, it may not have the most relevant information. The Wiki was last updated for v1.3.2 @ 12/19/2024
+This project is created and maintained by Knivier, which includes all projects, bugs, and this Wiki. Due to delayed updates for the Wiki, it may not have the most relevant information. Check the last update day for relevance.
