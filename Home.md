@@ -24,8 +24,6 @@ To get started, all you need to do is follow the Wiki tutorials! You've made it 
 For more deeply informational resources, below is the Activerse Developers Insider Release 1, attributed with v1.0.8-delta. This guide is mainly AI paraphrased and generated, but fact checked and is the best guide for those that want to delve deeply into the mechanics of the game and how it works.
 [ActiverseInsiderv1.pdf](https://github.com/user-attachments/files/16058720/Activerse.Developers.Insider.Release_.1.pdf)
 
-An entirely different resource could be you seeing what the engine is truly capable of. Games are always being created and tested under the engine. 
-
-One such game is the Hopping Game: https://github.com/knivier/Hopping-Game (Edited via VSCode).
+An entirely different resource could be you seeing what the engine is truly capable of. Games are always being created and tested under the engine. As of v1.3.3, example games are released in the main section.
 
 More example games are always being released to show you the true capability of Activerse.
